@@ -39,7 +39,7 @@ jobs:
 
       - name: Compiler Linux Desktop (winit + wgpu) & liblflamingo.so
         working-directory: native-build
-        run: cargo build --release --features desktop
+        run: cargo build --release --features "desktop,v8-jit"
 
       - name: Préparer l'artefact Linux
         run: |
@@ -75,7 +75,7 @@ jobs:
 
       - name: Compiler Windows Desktop (winit + wgpu) & lflamingo.dll
         working-directory: native-build
-        run: cargo build --release --features desktop
+        run: cargo build --release --features "desktop,v8-jit"
 
       - name: Préparer l'artefact Windows
         shell: pwsh
