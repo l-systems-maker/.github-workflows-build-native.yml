@@ -1,0 +1,6 @@
+{
+  "name": "L-Flamingo v11.0.0",
+  "description": "Aperçu interactif du moteur web autonome unifié L-Flamingo v11.0.0 (Marteau Noir 8.1, HostBridge l-flamingo-host/v1, ABI FLMT/v1 64 octets et suite de conformité).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
